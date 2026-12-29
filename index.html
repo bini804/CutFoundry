@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CutFoundry</title><link rel="stylesheet" href="style.css">
+<header><b>◢ CutFoundry</b><small>LINEAR STOCK PLANNER</small><button id="sample">Example</button><button id="save" disabled>Cut sheet ↓</button></header>
+<main><aside>
+<small>01　/　MATERIAL</small>
+<h1>Plan a cut list</h1>
+<div class="pair"><label>Bar length · mm<input id="length" type="number" min="1" max="100000"></label><label>Kerf · mm<input id="kerf" type="number" min="0" max="100"></label></div>
+<label>Part · Length (mm) · Quantity<textarea id="data" rows="8" spellcheck="false"></textarea></label>
+<p>One label per line. Include one blade width for each piece, including the last.</p>
+<button id="go">Optimize layout ↗</button>
+<div id="notice" role="status"></div>
+</aside><section>
+<div class="line"><small>02　/　LAYOUT</small><b id="proof"></b></div>
+<div id="result" aria-live="polite">Add parts and run the planner.</div>
+<div id="legend"></div><div id="bars"></div><div id="selection"></div>
+<div class="line"><h2>Cut checklist</h2><b id="progress"></b></div><p>Check off pieces as you go. Replanning clears this local checklist.</p>
+<div class="scroll" id="sheet"></div>
+</section></main>
+<script src="engine.js"></script><script src="app.js"></script></html>
